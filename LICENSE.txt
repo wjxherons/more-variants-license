@@ -1,0 +1,55 @@
+More Variants — Custom License
+
+Version: 1.0
+
+Copyright (c) 2026 More Variants Author. All rights reserved.
+
+1. Ownership
+
+All original source code, original textures, models, configuration files and other original assets created for More Variants remain the property of their respective authors.
+
+This license does not grant ownership of any third-party materials.
+
+2. Permissions
+
+You are permitted to:
+
+- Download, install and use the original, unmodified mod for personal gameplay.
+- Include the original, unmodified JAR in publicly or privately distributed Minecraft modpacks.
+- Redistribute the original, unmodified JAR on other websites, provided that the requirements in Section 3 are followed.
+- Showcase the mod in videos, streams, screenshots and articles, with appropriate credit.
+
+3. Redistribution requirements
+
+When redistributing the mod:
+
+- The JAR must remain completely unmodified.
+- The original author and mod name must be credited.
+- A link to the official project page must be provided where reasonably possible.
+- The original file must not be presented as your own work.
+- No additional restrictions may be imposed that prevent users from exercising the permissions granted by this license.
+
+4. Prohibited activities
+
+Without explicit written permission from the copyright holder, you may not:
+
+- Modify, adapt, or publish modified versions of the mod.
+- Copy or reuse the original code or assets in another project.
+- Extract and redistribute original assets separately.
+- Claim authorship of the mod or impersonate its author.
+- Sell the mod itself or charge users specifically for access to it.
+- Reverse engineer or decompile the mod, except where such activity is permitted by applicable mandatory law.
+
+5. Third-party materials
+
+Minecraft, Mojang, Microsoft, Fabric and other third-party names, software and assets remain the property of their respective owners.
+
+This license does not grant rights to any third-party materials.
+
+6. Disclaimer
+
+This project is an independent community modification. It is NOT AN OFFICIAL MINECRAFT PRODUCT and is NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
+7. Contact
+
+For permissions beyond those granted here, please contact the original author through the official project page.
