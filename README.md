@@ -1,0 +1,1 @@
+# more-variants-license
